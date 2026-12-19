@@ -245,6 +245,75 @@ GitHub: [@kuangphysics](https://github.com/kuangphysics)
 > It has not been clinically validated and is not intended to replace
 > emergency medical services.
 
+## 🌐 Interactive Web Application Simulation
+
+### GIL Smart Fall Detection & Remote Monitoring V1.0
+
+🔗 **[Launch Live Simulation](https://smartfall_detection_gil_v1.oneapp.dev/)**
+
+เว็บแอปพลิเคชันจำลองระบบตรวจจับการล้มและติดตาม
+สถานะผู้สูงอายุจากระยะไกล เพื่อสาธิตแนวคิดและ
+กระบวนการทำงานของระบบก่อนนำไปใช้งานกับอุปกรณ์จริง
+
+### ⚙️ Simulation Features
+
+- 3D Human Motion Simulation
+- 12 Human Activity Scenarios
+- Virtual 6-Axis IMU Sensor
+- Real-time Accelerometer & Gyroscope Graphs
+- Sampling Rate 100 Hz
+- Sliding Window 300 × 6
+- Rule-based Fall Detection
+- AI Classification Demo
+- Inference Time Measurement (Browser)
+- Event-driven Architecture Simulation
+- FreeRTOS Task Monitoring Simulation
+- Emergency SOS & Countdown
+- Telegram Notification Simulation
+- Wi-Fi Disconnection & Offline Queue
+- Battery & Sensor Failure Simulation
+- Physics-based Experiment
+- Confusion Matrix & Performance Metrics
+- CSV Data Export / Import
+- Thai / English Language Support
+
+### 🎮 How to Demonstrate
+
+1. เปิดเว็บไซต์ Live Simulation
+2. กด Auto Demo เพื่อจำลองสถานการณ์อัตโนมัติ
+3. เลือกกิจกรรมการเคลื่อนไหวของตัวละคร
+4. ทดลองสถานการณ์การล้มในทิศทางต่าง ๆ
+5. สังเกตสัญญาณ IMU และผลการตรวจจับ
+6. ทดลองระบบ Emergency SOS
+7. ตรวจสอบ Event History และ Export CSV
+
+### 📌 Development Status
+
+This web application is an interactive simulation
+developed for conceptual demonstration and educational
+purposes.
+
+Sensor signals are synthetic. AI classification,
+FreeRTOS tasks and Telegram notifications are simulated.
+
+The simulation is designed to demonstrate the proposed
+system architecture before integration with the physical
+ESP32-S3 Edge AI device.
+
+### 🛠️ Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
+- Canvas API
+- Web Audio API
+- OneCompiler
+
 ---
+
+Developed by Worakarn
+KMUTT Non-Degree Program 2569
+ND01 — Embedded Systems & IoT
 
 © 2026 GIL Smart Fall Detection & Remote Monitoring
